@@ -4,6 +4,6 @@ With StudentDiary user can :
   * Add and delete days
   * Change subjects on a certain day
   * Add and modify pair times
-* Add,delete and modify information about subjects (Name of the subject, its description and teacher) and teachers (Name and general description)
-* Schedule on the next weeks will be auto-generated based on previous ones.
-* Store information about his home work and another tasks, each task has its priority, dead line date, description and subject its related to
+* Add,delete and modify information about subjects (Name of the subject, it's description and teacher) and teachers (Name and general description)
+* Schedule for the next weeks will be auto-generated, based on previous ones.
+* Store information about his homework and another tasks. Each task has it's priority, deadline, description and subject it is related to
