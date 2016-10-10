@@ -1,2 +1,3 @@
 Welcome to the StudentDiary wiki!
-[BR](https://github.com/OleksandrTerletskyy/StudentDiary/wiki/Application-features)
+
+StudentDiary will help you to structure your schedule.
