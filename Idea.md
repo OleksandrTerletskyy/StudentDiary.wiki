@@ -1,0 +1,1 @@
+The Idea of the StudentDiary is to help students to structure and organize their University schedule in a flexible way. 
