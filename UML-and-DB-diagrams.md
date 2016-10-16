@@ -1,0 +1,1 @@
+![https://github.com/OleksandrTerletskyy/StudentDiary/blob/master/Images/StudentDiaryDataBaseDiagram.png]
