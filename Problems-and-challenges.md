@@ -27,4 +27,8 @@ I am student and many my friends are, so i modified that idea to be useful for s
 
 ***
 
+**Situation:** Developing UI via WPF  
+**Task:** At this point i knew how to store schedule and how to get it but i didn't know how to display it. In the beginning i thought i can use DataGrid but unfortunately it doesn't have enouth flexibility and functionatily.  
+**Action: ** I decided to create a user control. It containes a collection of lisboxes (Every listbox represents a certain day) and also a convenient interface to them.  
+**Result** Such solution was good for my needs and in future i had no problems with expanding functionality of my schedule.  
 
