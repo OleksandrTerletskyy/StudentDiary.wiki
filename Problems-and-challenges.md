@@ -1,6 +1,6 @@
-**Situation:** Starting stage of development, nothing has done.
-**Task:** At the beginning main task for me was to find a thema which is, from the one hand, not that hard and long to implement but also has a real use from the another. Also i was going to do something, that is not usual for, something where i can improve myself.
-**Action:** I started to ask my friends and parents about their everyday problems, and how i can help them with my project.
+**Situation:** Starting stage of development, nothing has done. 
+**Task:** At the beginning main task for me was to find a thema which is, from the one hand, not that hard and long to implement but also has a real use from the another. Also i was going to do something, that is not usual for, something where i can improve myself. 
+**Action:** I started to ask my friends and parents about their everyday problems, and how i can help them with my project. 
 My mom gave me a nice idea about business sheduler, where she can note about different meetings, tasks, orders.
 I am student and many my friends are, so i modified that idea to be useful for students. Many of us had in school diaries where we can fill information about subjects, teachers, different home tasks. But paper has its own weaknesses:
  * You can't rewrite what u have already written
@@ -9,14 +9,14 @@ I am student and many my friends are, so i modified that idea to be useful for s
  * Again you have to manually fill different data that repeats or can be calculated
  * There is no such thing like a search
  * For different years/semesters you have to buy another diary, you just can't hold everything in one.
-**Result:**
+**Result:** 
  The result was the idea of StudentDiary
 
-**Situation:** Developing database
-**Task:** The next difficult i faced was the way to store user information about his shedule. There were many things that had to be considered, such as the year, student has subjects in, also month, week, numerator/denominator, certain day. Student can have studies in sunday/saturday, some days can be free of subjects. Every week can be unique!
-**Action:**
+**Situation:** Developing database 
+**Task:** The next difficult i faced was the way to store user information about his shedule. There were many things that had to be considered, such as the year, student has subjects in, also month, week, numerator/denominator, certain day. Student can have studies in sunday/saturday, some days can be free of subjects. Every week can be unique! 
+**Action:** 
 I decided to create a table named tblSchedule every row of which contains the information about concrete pair in the certain day,week,semester,year etc.
-**Result:**
+**Result:** 
 That worked for me and in future i didn't have to reform my database
 
 **Situation:** Working on the backend
