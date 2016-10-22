@@ -29,12 +29,12 @@ I am student and many my friends are, so i modified that idea to be useful for s
 
 **Situation:** Developing UI via WPF  
 **Task:** At this point i knew how to store schedule and how to get it but i didn't know how to display it. In the beginning i thought i can use DataGrid but unfortunately it doesn't have enouth flexibility and functionatily.  
-**Action: ** I decided to create a user control. It containes a collection of lisboxes (Every listbox represents a certain day) and also a convenient interface to them.  
+**Action:** I decided to create a user control. It containes a collection of lisboxes (Every listbox represents a certain day) and also a convenient interface to them.  
 **Result** Such solution was good for my needs and in future i had no problems with expanding functionality of my schedule.  
 
 ***
 
 **Situation:** Ending stage of development  
 **Task:** When i started to work on the project my WPF experience was very low, so that resulted in quite low xaml code quality. I understood that in many situations i had to use bindings, triggers and styles instead of codebehing handlers and repeting myself. Bad xaml and code-behind design caused in low code reusability and bad stability.     
-**Action: ** I didn't have much time to fix all bags so i considered in fixing the most explicit of them.  
+**Action:** I didn't have much time to fix all bags so i considered in fixing the most explicit of them.  
 **Result** StudentDiary is usable but still there are many bugs that have to be fixed, and after some time of usage user will notice them. Ideally major part of FrontEnd has to be rewritten.
